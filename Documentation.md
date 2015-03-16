@@ -1,3 +1,9 @@
+Cette page contient la documentation pour les parties qui ne sont pas correcte dans la documentation officielle.
+
+
+***
+
+
 # LCD
 
 Pour l'utilisation du LCD il vaut mieux se référencer à la documentation du LCD directement plutôt que celle du robot.
