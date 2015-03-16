@@ -27,8 +27,8 @@ Pour effacer le texte, je n'ai pas trouvé d'autre solution que de réécrire la
 
 ### Afficher une image
 
-Dans la carte SD il faut mettre un fichier au format ``PC bitmap, Windows 3.x format, 128 x 160 x 24`` (est ce que n'importe quel format BMP fonctionne ?).
-Le nom du fichier doit être relativement cours (Combien exactement ?).
+Dans la carte SD il faut mettre un fichier au format ``PC bitmap, Windows 3.x format, 128 x 160 x 24``. _(Est ce que n'importe quel format BMP fonctionne ?)_
+Le nom du fichier doit être relativement cours. _(Combien de caractères exactement ?)_
 
 Dans le code :
 1. Il faut initialiser l'afficher avec [``beginTFT``](http://arduino.cc/en/Reference/RobotBeginLCD) et le lecteur de carte SD avec [``beginSD``](http://arduino.cc/en/Reference/SDbegin) dans la fonction ``setup``
