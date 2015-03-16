@@ -1,2 +1,4 @@
-La doc n'étant pas à jour, en plus des codes de test on va mettre une doc à jour pour le robot qu'on a ici.
-par MIAGE Orléans
+Ce github a pour objectif de contenir :
+* Une doc à jour contrairement à celle du site arduino
+* Des codes de test
+* Des info sur les alternatives à l'IDE arduino officiel qui n'est pas stable.
