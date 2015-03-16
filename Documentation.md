@@ -1,4 +1,4 @@
-Cette page contient la documentation pour les parties qui ne sont pas correcte dans la documentation officielle.
+Cette page contient la documentation pour les parties qui ne sont pas correctes ou insuffisantes dans la documentation officielle.
 
 
 ***
