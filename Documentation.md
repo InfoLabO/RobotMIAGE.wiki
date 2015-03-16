@@ -17,21 +17,20 @@ Robot.stroke(0,0,255);
 Robot.text("It works !", 0, 0);
 ```
 
+Pour effacer le texte, je n'ai pas trouvé d'autre solution que de réécrire la même chose par dessus en utilisant la couleur de fond ou tous effacer et réécrire tous ce que l'on voulait garder.
+
 ### Afficher une image
 
 Dans la carte SD il faut mettre un fichier au format ``PC bitmap, Windows 3.x format, 128 x 160 x 24``
 Le nom du fichier doit être relativement cours.
 
+Dans le code :
 1. Il faut initialiser l'afficher avec [``beginTFT``](http://arduino.cc/en/Reference/RobotBeginLCD) et le lecteur de carte SD avec [``beginSD``](http://arduino.cc/en/Reference/SDbegin) dans la fonction ``setup``
 ```
 Robot.beginTFT();
 Robot.beginSD();
 ```
-2. Commencer par définir la couleur d'écriture avec [``stroke``](http://arduino.cc/en/Reference/TFTStroke)
+2. Afficher l'image avec[``drawBMP``](http://arduino.cc/en/Reference/RobotDrawBMP)
 ```
-Robot.stroke(0,0,255);
-```
-3. Écrire le texte avec la commande [``text``](http://arduino.cc/en/Reference/TFTText)
-```
-Robot.text("It works !", 0, 0);
+Robot.drawBMP("logo.bmp", 0, 0);
 ```
