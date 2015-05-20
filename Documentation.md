@@ -40,3 +40,24 @@ Robot.beginSD();
 ```
 Robot.drawBMP("logo.bmp", 0, 0);
 ```
+
+#Utilisation du capteur Ultrason
+
+##Récupérer la distance d'un capteur Ultrason
+
+1. Il faut commencer par identifier les pins que nous avons besoin (celles ci dessous dans notre cas)
+```
+int rightPin = M0;
+int frontRightPin = M1;
+int frontPin = M2;
+int frontLeftPin = M3;
+int leftPin = M4;
+int backleftPin = M5;
+int backPin = M6;
+int backRightPin = M7;
+```
+
+2. Ensuite on récupère la valeur du capteur avec [``analogRead``](http://www.arduino.cc/en/Reference/RobotAnalogRead)
+```
+int sensorValue = Robot.analogRead(frontPin);
+```
