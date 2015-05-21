@@ -62,7 +62,7 @@ Ensuite on récupère la valeur du capteur avec [``analogRead``](http://www.ardu
 int sensorValue = Robot.analogRead(frontPin);
 ```
 
-##Exemple code PID ARDUINO
+#Exemple code PID ARDUINO
 ```
 /**
 * Asservissement d'un moteur à l'aide d'un régulateur PID
